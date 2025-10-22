@@ -16,7 +16,7 @@ await connectDB();
 
 app.use(express.json());
 app.use(cors({
-  origin: ["http://localhost:5173", "https://ping-up-server-nu.vercel.app"],
+  origin: ["http://localhost:5173", "https://ping-up-client-nine.vercel.app"],
   credentials: true, 
 }));
 app.use(clerkMiddleware());
